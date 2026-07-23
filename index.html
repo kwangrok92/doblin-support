@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doblin — 지원 / Support</title>
+<style>
+  :root {
+    --bg: #0B120D;
+    --bg2: #070A08;
+    --surface: #131A15;
+    --border: #223026;
+    --text: #F4FFF8;
+    --muted: #9DB3A6;
+    --mint: #4DE38C;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background:
+      radial-gradient(120% 55% at 50% 0%, rgba(20,53,31,.9) 0%, rgba(10,16,12,0) 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: -apple-system, "SF Pro Rounded", "Apple SD Gothic Neo", system-ui, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    padding: 0 20px 80px;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; }
+  header { text-align: center; padding: 88px 0 40px; }
+  .doblin {
+    width: 76px; height: 76px; margin: 0 auto 22px;
+    border-radius: 42% 42% 46% 46% / 46%;
+    background: radial-gradient(circle at 38% 32%, #7CF3B0, #34C871 70%);
+    box-shadow: 0 0 44px rgba(77,227,140,.45);
+    position: relative;
+  }
+  .doblin::before, .doblin::after {
+    content: ""; position: absolute; top: 42%;
+    width: 8px; height: 12px; border-radius: 4px; background: #0C1A11;
+  }
+  .doblin::before { left: 30%; }
+  .doblin::after { right: 30%; }
+  h1 { font-size: 34px; font-weight: 800; letter-spacing: -.5px; }
+  .tagline { color: var(--muted); font-size: 17px; margin-top: 8px; }
+  h2 {
+    font-size: 14px; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .8px; color: var(--mint); margin: 40px 0 14px;
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 20px; padding: 22px 24px;
+  }
+  .card + .card { margin-top: 12px; }
+  .row { display: flex; align-items: baseline; gap: 10px; }
+  .row + .row { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
+  .row .label { font-weight: 600; min-width: 92px; }
+  a { color: var(--mint); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  p { color: var(--muted); }
+  p.lead { color: var(--text); }
+  .en { color: var(--muted); font-size: 15px; margin-top: 3px; }
+  .faq q { display: block; font-weight: 600; color: var(--text); }
+  .faq q::before { content: none; }
+  .faq p { margin-top: 4px; }
+  footer {
+    text-align: center; color: var(--muted); font-size: 13px;
+    margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border);
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="doblin" aria-hidden="true"></div>
+    <h1>Doblin</h1>
+    <p class="tagline">지금 할 일, 딱 하나 · One task, right now.</p>
+  </header>
+
+  <h2>도움받기 · Get help</h2>
+  <div class="card">
+    <div class="row">
+      <span class="label">이메일</span>
+      <div>
+        <a href="mailto:kim.kwangrok@cashwalk.io">kim.kwangrok@cashwalk.io</a>
+        <div class="en">Email — the fastest way to reach us.</div>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">문의·버그</span>
+      <div>
+        <a href="https://github.com/kwangrok92/doblin-support/issues">GitHub Issues</a>
+        <div class="en">Questions &amp; bug reports on GitHub.</div>
+      </div>
+    </div>
+    <div class="row">
+      <span class="label">앱 안에서</span>
+      <div>
+        설정 탭에서 언제든 도움말을 볼 수 있어요.
+        <div class="en">Tap the ⓘ hints or Settings inside the app.</div>
+      </div>
+    </div>
+  </div>
+
+  <h2>자주 묻는 질문 · FAQ</h2>
+  <div class="card faq">
+    <div class="row"><div>
+      <q>계정이 필요한가요? · Do I need an account?</q>
+      <p>아니요. Doblin은 계정 없이 바로 사용합니다. 할 일은 기기 안에만 저장돼요.<br>
+      <span class="en">No. Doblin works with no account — your tasks stay on your device.</span></p>
+    </div></div>
+    <div class="row"><div>
+      <q>데이터는 어디에 저장되나요? · Where is my data?</q>
+      <p>모두 기기 내부에 저장됩니다. 서버로 보내지 않고, 추적도 하지 않아요.<br>
+      <span class="en">Everything is on-device. Nothing is sent to a server, and there is no tracking.</span></p>
+    </div></div>
+    <div class="row"><div>
+      <q>어떤 기기를 지원하나요? · Which devices?</q>
+      <p>iPhone과 iPad (iOS/iPadOS 17 이상). 5개 언어를 지원합니다.<br>
+      <span class="en">iPhone and iPad on iOS/iPadOS 17+, in five languages.</span></p>
+    </div></div>
+  </div>
+
+  <h2>개인정보 · Privacy</h2>
+  <div class="card">
+    <p class="lead">Doblin은 어떤 데이터도 수집하지 않습니다.
+    자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>을 확인하세요.</p>
+    <p class="en" style="margin-top:6px">Doblin collects no data. Read the full
+    <a href="privacy.html">Privacy Policy</a>.</p>
+  </div>
+
+  <footer>
+    © 2026 KWANG ROK KIM · Doblin<br>
+    <a href="privacy.html">Privacy Policy</a> · <a href="mailto:kim.kwangrok@cashwalk.io">Contact</a>
+  </footer>
+</div>
+</body>
+</html>

@@ -65,22 +65,68 @@
   <header>
     <a class="back" href="index.html">← Doblin 지원 / Support</a>
     <h1>개인정보 처리방침<br>Privacy Policy</h1>
-    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-07-23</p>
+    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-08-06</p>
   </header>
 
   <div class="summary">
-    한 줄 요약: <b>Doblin은 어떤 개인 데이터도 수집하지 않습니다.</b>
-    계정도, 추적도, 광고도, 제3자 분석 도구도 없습니다.
-    <div class="en">In short: <b>Doblin collects no personal data.</b>
-    No account, no tracking, no ads, no third-party analytics.</div>
+    한 줄 요약: <b>할 일에 적은 내용은 절대 기기를 떠나지 않습니다.</b>
+    계정도, 광고도, 추적도 없습니다. 1.2.0부터 앱을 고치기 위한
+    <b>익명 크래시 리포트와 사용 통계</b>만 보내며, 설정에서 끌 수 있습니다.
+    <div class="en">In short: <b>what you write never leaves your device.</b>
+    No account, no ads, no tracking. From 1.2.0, Doblin sends
+    <b>anonymous crash reports and usage statistics</b> so it can be fixed and
+    improved — and you can switch that off in Settings.</div>
   </div>
 
   <section>
-    <h2>수집하는 데이터 · Data we collect</h2>
-    <p class="ko">없습니다. Doblin은 사용자를 식별할 수 있는 어떤 정보도 수집하거나
-    서버로 전송하지 않습니다. 이름·이메일·위치·사용 기록을 요구하지 않습니다.</p>
-    <p>None. Doblin does not collect or transmit any information that could identify
-    you. It never asks for your name, email, location, or usage history.</p>
+    <h2>절대 보내지 않는 것 · What we never send</h2>
+    <p class="ko"><b>할 일의 제목·메모·마감일, 그리고 사용자가 입력한 모든 내용</b>은
+    기기를 떠나지 않습니다. 이름·이메일·전화번호·위치·연락처도 요구하지 않습니다.
+    Doblin에는 계정이 없고 로그인이 없으므로, 보낸 어떤 정보도 <b>사용자 개인과
+    연결되지 않습니다.</b></p>
+    <p><b>Your task titles, notes, due dates — everything you type</b> — stay on
+    your device. Doblin never asks for your name, email, phone number, location,
+    or contacts. There is no account and no sign-in, so nothing that is sent can
+    be tied back to you.</p>
+  </section>
+
+  <section>
+    <h2>보내는 것 · What we do send</h2>
+    <p class="ko"><b>버전 1.2.0부터</b>입니다. 1.1.0 이하를 쓰고 계신다면 아래 항목은
+    전송되지 않으며, 앱은 아무 데이터도 밖으로 보내지 않습니다.</p>
+    <p><b>This applies from version 1.2.0.</b> If you are on 1.1.0 or earlier, none of
+    the below is sent — the app transmits nothing at all.</p>
+    <p class="ko">앱이 왜 죽었는지 알아내고, 어떤 기능이 실제로 쓰이는지 파악하기 위해
+    <b>Google의 Firebase</b>(Crashlytics · Analytics)를 사용합니다. 전송되는 것은:</p>
+    <ul class="ko">
+      <li><b>크래시 리포트</b> — 충돌 지점의 스택, 기기 모델, iOS 버전</li>
+      <li><b>사용 통계</b> — 어떤 화면을 봤는지, 할 일을 추가·완료했는지 같은
+        <b>동작의 종류</b>와 횟수</li>
+      <li><b>익명 앱 인스턴스 ID</b> — 앱을 지우면 함께 사라지는 임의의 식별자</li>
+    </ul>
+    <p>To find out why the app crashed and which features actually get used,
+    Doblin uses <b>Google Firebase</b> (Crashlytics and Analytics). What is sent:</p>
+    <ul>
+      <li><b>Crash reports</b> — the stack at the point of the crash, device model, iOS version</li>
+      <li><b>Usage statistics</b> — the <b>kind</b> of action taken (a screen was
+        viewed, a task was added or completed) and how often</li>
+      <li><b>An anonymous app-instance ID</b> — a random identifier that disappears
+        when you delete the app</li>
+    </ul>
+    <p class="ko">전송되는 이벤트 목록은 소스 코드에
+    <a href="https://github.com/kwangrok92/Doblin/blob/main/Doblin/Analytics/AnalyticsEvent.swift"><code>AnalyticsEvent.swift</code></a>
+    로 전부 공개되어 있습니다. 목록에 없는 것은 보내지 않습니다.</p>
+    <p>The complete list of events is public in the source, as
+    <a href="https://github.com/kwangrok92/Doblin/blob/main/Doblin/Analytics/AnalyticsEvent.swift"><code>AnalyticsEvent.swift</code></a>.
+    Nothing outside that list is sent.</p>
+  </section>
+
+  <section>
+    <h2>끄는 방법 · How to turn it off</h2>
+    <p class="ko"><b>설정 &gt; 개인정보 &gt; 사용 데이터 보내기</b>를 끄면 크래시 리포트와
+    사용 통계 전송이 즉시 멈춥니다. 재시작할 필요 없습니다.</p>
+    <p>Turn off <b>Settings &gt; Privacy &gt; Send usage data</b> and both crash
+    reports and usage statistics stop immediately. No restart needed.</p>
   </section>
 
   <section>
@@ -105,16 +151,27 @@
 
   <section>
     <h2>제3자 · Third parties</h2>
-    <p class="ko">Doblin에는 분석 SDK, 광고 네트워크, 크래시 리포터, 트래커가
-    전혀 없습니다. 앱은 네트워크 요청을 하지 않으며, 오프라인에서 완전히 동작합니다.</p>
-    <p>Doblin contains no analytics SDKs, ad networks, crash reporters, or trackers.
-    The app makes no network requests and works fully offline.</p>
+    <p class="ko">위에 적은 <b>Google Firebase</b>(Crashlytics · Analytics)가 유일한
+    제3자입니다. <b>광고 네트워크는 없고, 데이터 브로커에 넘기지 않으며, 광고 식별자
+    (IDFA)도 수집하지 않습니다.</b> 다른 회사의 앱이나 웹사이트에서 얻은 데이터와
+    결합하지 않으므로, Apple이 정의하는 의미의 <b>'추적'을 하지 않습니다</b> — 그래서
+    추적 동의창이 뜨지 않습니다. 할 일 데이터 자체는 여전히 서버로 가지 않으며, 앱은
+    인터넷 없이도 완전히 동작합니다.</p>
+    <p><b>Google Firebase</b> (Crashlytics and Analytics), described above, is the
+    only third party. <b>There are no ad networks, nothing is sold or handed to
+    data brokers, and no advertising identifier (IDFA) is collected.</b> Doblin
+    does not combine anything with data from other companies' apps or websites,
+    so it does not <b>track</b> you in Apple's sense of the word — which is why
+    you never see a tracking prompt. Your task data still never goes to a server,
+    and the app works fully without an internet connection.</p>
   </section>
 
   <section>
     <h2>어린이 · Children</h2>
-    <p class="ko">Doblin은 데이터를 수집하지 않으므로 모든 연령이 안전하게 사용할 수 있습니다.</p>
-    <p>Because Doblin collects no data, it is safe for users of all ages.</p>
+    <p class="ko">Doblin은 개인을 식별할 수 있는 정보를 수집하지 않고, 광고도 표시하지
+    않으므로 모든 연령이 안전하게 사용할 수 있습니다.</p>
+    <p>Doblin collects nothing that identifies a person and shows no ads, so it is
+    safe for users of all ages.</p>
   </section>
 
   <section>

@@ -1,0 +1,44 @@
+# Publishes the two static pages that back Doblin's App Store listing:
+#   Support URL         https://kwangrok92.github.io/doblin-support/
+#   Privacy Policy URL  https://kwangrok92.github.io/doblin-support/privacy.html
+#
+# Both URLs are filed with App Store Connect, and App Review reads the privacy
+# policy against the app's privacy label — so a failed deploy here silently
+# leaves a stale policy in front of reviewers. That is exactly what happened on
+# 2026-08-06: GitHub's legacy Pages builder errored twice with a zero-duration
+# "Page build failed" and no detail, keeping the pre-Firebase policy live.
+#
+# This replaces that builder. The pages are hand-written HTML with no Jekyll
+# features, so they are uploaded as-is.
+name: Deploy pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish rather than cancelling it — a half-applied
+# privacy policy is worse than a slightly late one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

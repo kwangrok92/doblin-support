@@ -65,7 +65,7 @@
   <header>
     <a class="back" href="index.html">← Doblin 지원 / Support</a>
     <h1>개인정보 처리방침<br>Privacy Policy</h1>
-    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-08-06</p>
+    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-09-14</p>
   </header>
 
   <div class="summary">
@@ -113,12 +113,56 @@
       <li><b>An anonymous app-instance ID</b> — a random identifier that disappears
         when you delete the app</li>
     </ul>
-    <p class="ko">전송되는 이벤트 목록은 소스 코드에
-    <a href="https://github.com/kwangrok92/Doblin/blob/main/Doblin/Analytics/AnalyticsEvent.swift"><code>AnalyticsEvent.swift</code></a>
-    로 전부 공개되어 있습니다. 목록에 없는 것은 보내지 않습니다.</p>
-    <p>The complete list of events is public in the source, as
-    <a href="https://github.com/kwangrok92/Doblin/blob/main/Doblin/Analytics/AnalyticsEvent.swift"><code>AnalyticsEvent.swift</code></a>.
-    Nothing outside that list is sent.</p>
+    <p class="ko"><b>보내는 사용 통계의 전체 목록입니다</b> (버전 1.5.1 기준, 28개).
+    여기 없는 것은 보내지 않습니다. 1.5.1 이전 버전은 이 중 일부만 보냅니다 —
+    목록이 늘어난 것이지 성격이 바뀐 것은 아닙니다.</p>
+    <p><b>The complete list of usage statistics sent</b> (28 as of version 1.5.1).
+    Nothing outside this list is sent. Earlier versions send a subset of it — the
+    list grew; the kind of thing on it did not change.</p>
+    <ul class="ko">
+      <li><b>할 일</b> — 추가(어느 화면에서, 마감을 함께 정했는지, 날짜를 문장으로 적었는지),
+        완료(지났던 할 일인지, 어느 화면인지), 편집(<b>어떤 항목이 바뀌었는지 여부만</b>),
+        삭제(어디서 지웠는지, 완료된 것이었는지, 마감이 있었는지), 마감 한 번에 옮기기,
+        되돌리기, 순서 바꾸기</li>
+      <li><b>체크리스트</b> — 단계 수와 늘고 준 개수, 펼쳐 봤는지, 단계를 체크했는지와 진행 정도</li>
+      <li><b>알림</b> — 어떤 종류의 알림을 걸었는지(마감 시각 / 10분·30분·1시간·1일 전 /
+        직접 고른 시각)와 그 할 일에 마감이 있었는지, 그리고 기기의 <b>알림 권한 상태</b></li>
+      <li><b>성장·스트릭</b> — 도달한 단계, 골라 입은 단계, 스트릭이 이어짐·끊김(잃은 일수)·
+        프리즈 사용</li>
+      <li><b>안내</b> — 첫 실행 둘러보기의 시작·종료(어느 단계에서 끝냈는지)·다시 보기,
+        도움말(ⓘ) 열기</li>
+      <li><b>화면·설정</b> — 어떤 탭을 봤는지, 설정에서 무엇을 켜고 껐는지(알림·모션·햅틱·
+        세로 고정·테마·언어), 데이터 전체 삭제(지운 할 일 수와 누적 완료 수)</li>
+      <li><b>앱 평가</b> — 평가 요청이 나갔는지, 설정의 평가 링크를 눌렀는지</li>
+    </ul>
+    <ul>
+      <li><b>Tasks</b> — added (which screen, whether a due date came with it, whether the
+        date was typed as words), completed (whether it was late, which screen), edited
+        (<b>only which fields changed</b>), deleted (from where, whether it was done,
+        whether it had a deadline), one-tap deferral, undo, reordering</li>
+      <li><b>Checklists</b> — how many steps and how many were added or removed, whether one
+        was unfolded, whether a step was ticked and how far through it is</li>
+      <li><b>Reminders</b> — which kind was chosen (at the due time / 10 minutes, 30 minutes,
+        an hour or a day before / a time picked outright), whether that task had a deadline,
+        and the device's <b>notification permission status</b></li>
+      <li><b>Growth and streaks</b> — the stage reached, the stage chosen to wear, whether a
+        streak continued, ended (and how long it was) or was saved by a freeze</li>
+      <li><b>Guidance</b> — the first-run tour starting, ending (and at which step) or being
+        replayed; a help (ⓘ) tip being opened</li>
+      <li><b>Screens and settings</b> — which tab was viewed, which settings were switched
+        (notifications, motion, haptics, portrait lock, theme, language), and clearing all
+        data (how many tasks, and the lifetime completed count)</li>
+      <li><b>App rating</b> — that a review was asked for, and that the rating link in
+        Settings was tapped</li>
+    </ul>
+    <p class="ko">전부 <b>동작의 종류와 횟수</b>이고, 값은 숫자이거나 미리 정해진 몇 개의
+    단어 중 하나입니다. <b>사용자가 입력한 글자는 어떤 항목에도 들어가지 않습니다</b> —
+    "제목이 바뀌었다"는 보내지만 바뀐 제목은 보내지 않는 식입니다. 앱 코드에서도 이 목록은
+    고정된 열거형 하나로만 표현되어, 입력한 내용이 실릴 수 없게 되어 있습니다.</p>
+    <p>All of it is the <b>kind</b> of action and how often, with values that are either
+    numbers or one of a few fixed words. <b>Nothing you typed appears in any of them</b> —
+    "the title changed" is sent; the title is not. In the app's own code this list is a
+    single closed type, so there is no path by which your content could ride along.</p>
   </section>
 
   <section>

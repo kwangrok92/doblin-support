@@ -99,7 +99,8 @@
     <p class="ko">앱이 왜 죽었는지 알아내고, 어떤 기능이 실제로 쓰이는지 파악하기 위해
     <b>Google의 Firebase</b>(Crashlytics · Analytics)를 사용합니다. 전송되는 것은:</p>
     <ul class="ko">
-      <li><b>크래시 리포트</b> — 충돌 지점의 스택, 기기 모델, iOS 버전</li>
+      <li><b>크래시 리포트</b> — 충돌 지점의 스택, 기기 모델, iOS와 앱 버전, 그때의 메모리 상태와
+        화면 방향, 기기의 언어·지역 설정, 충돌 직전에 보낸 사용 통계(아래 목록 안의 것)</li>
       <li><b>사용 통계</b> — 어떤 화면을 봤는지, 할 일을 추가·완료했는지 같은
         <b>동작의 종류</b>와 횟수</li>
       <li><b>익명 앱 인스턴스 ID</b> — 앱을 지우면 함께 사라지는 임의의 식별자</li>
@@ -107,7 +108,9 @@
     <p>To find out why the app crashed and which features actually get used,
     Doblin uses <b>Google Firebase</b> (Crashlytics and Analytics). What is sent:</p>
     <ul>
-      <li><b>Crash reports</b> — the stack at the point of the crash, device model, iOS version</li>
+      <li><b>Crash reports</b> — the stack at the point of the crash, device model, iOS and app
+        versions, memory use and screen orientation at that moment, the device's language and region
+        setting, and the usage statistics from just before it (from the list below)</li>
       <li><b>Usage statistics</b> — the <b>kind</b> of action taken (a screen was
         viewed, a task was added or completed) and how often</li>
       <li><b>An anonymous app-instance ID</b> — a random identifier that disappears
@@ -123,8 +126,9 @@
     <ul class="ko">
       <li><b>할 일</b> — 추가(어느 화면에서, 마감을 함께 정했는지, 날짜를 문장으로 적었는지),
         완료(지났던 할 일인지, 어느 화면인지), 하지 않기로 하고 빼기(반복 할 일인지), 편집(<b>어떤 항목이 바뀌었는지 여부만</b>),
-        삭제(어디서 지웠는지, 완료된 것이었는지, 마감이 있었는지), 마감 한 번에 옮기기,
-        되돌리기, 순서 바꾸기, 지금 할 일 카드 넘기기, 한꺼번에 적기로 여러 개 담기(<b>몇 개를
+        삭제(어디서 지웠는지, 완료된 것이었는지, 마감이 있었는지), 마감 한 번에 옮기기(오늘·내일·주말
+        중 어디로 옮겼는지, 얼마나 지나 있었는지를 몇 시간·며칠·몇 주 같은 구간으로), 되돌리기(삭제·완료처럼
+        어떤 동작을 되돌렸는지), 순서 바꾸기, 지금 할 일 카드 넘기기(앞으로인지 뒤로인지), 한꺼번에 적기로 여러 개 담기(<b>몇 개를
         담았는지</b>와 이어 쓴 글을 나눴는지, 나눈 것을 고쳤는지만)</li>
       <li><b>체크리스트</b> — 단계 수와 늘고 준 개수, 펼쳐 봤는지, 단계를 체크했는지와 진행 정도</li>
       <li><b>알림</b> — 어떤 종류의 알림을 걸었는지(마감 시각 / 10분·30분·1시간·1일 전 /
@@ -135,21 +139,22 @@
         무엇을 눌렀고 할 일로 이어졌는지, 처음 설치한 날 담은 할 일의 <b>개수</b>, 설치 1·7·30일째에
         다시 열었는지</li>
       <li><b>구슬·스트릭</b> — 구슬 화면을 열었는지, 한 달 그림의 공유 창을 열었는지와 그때 할 일
-        글을 켰는지(<b>글과 그림은 보내지 않습니다</b>), 스트릭이 이어짐·끊김(잃은 일수)·프리즈 사용,
+        글을 켰는지(<b>글과 그림은 보내지 않습니다</b>), 스트릭이 이어짐(며칠째인지)·끊김(잃은 일수)·프리즈 사용(며칠째인지),
         달력을 열었는지와 어디서 열었는지. 1.10.0까지의 버전은 도블린이 도달한 단계와 골라 입은
         단계도 보냅니다</li>
       <li><b>안내</b> — 첫 실행 둘러보기의 시작·종료(어느 단계에서 끝냈는지)·다시 보기,
-        도움말(ⓘ) 열기</li>
-      <li><b>화면·설정</b> — 어떤 탭을 봤는지, 설정에서 무엇을 켜고 껐는지(알림·모션·햅틱·
-        세로 고정·테마·언어·기본 알림·아침 알림), 데이터 전체 삭제(지운 할 일 수와 누적 완료 수)</li>
+        도움말(ⓘ) 열기(어느 도움말인지)</li>
+      <li><b>화면·설정</b> — 어떤 탭을 봤는지, 설정에서 무엇을 무엇으로 바꿨는지(알림·모션·햅틱·
+        세로 고정·아침 알림은 켬과 끔, 테마·언어·기본 알림은 고른 값), 데이터 전체 삭제(지운 할 일 수와 누적 완료 수)</li>
       <li><b>앱 평가</b> — 평가 요청이 나갔는지(버전 1.11.0부터는 그때의 구슬 수도), 설정의 평가 링크를 눌렀는지</li>
     </ul>
     <ul>
       <li><b>Tasks</b> — added (which screen, whether a due date came with it, whether the
         date was typed as words), completed (whether it was late, which screen), let go (whether it repeats), edited
         (<b>only which fields changed</b>), deleted (from where, whether it was done,
-        whether it had a deadline), one-tap deferral, undo, reordering, swiping the Now
-        card, adding several at once from a brain dump (<b>only how many</b>, whether the page was
+        whether it had a deadline), one-tap deferral (to today, tomorrow or the weekend, and
+        roughly how late it was, as a range such as hours, days or weeks), undo (which kind of action
+        was undone), reordering, swiping the Now card (forward or back), adding several at once from a brain dump (<b>only how many</b>, whether the page was
         split into tasks and whether the split was changed)</li>
       <li><b>Checklists</b> — how many steps and how many were added or removed, whether one
         was unfolded, whether a step was ticked and how far through it is</li>
@@ -164,24 +169,25 @@
         days later</li>
       <li><b>Beads and streaks</b> — the beads being opened, the share sheet for a month&rsquo;s picture
         being opened and whether the tasks were shown on it (<b>never the words or the picture</b>),
-        whether a streak continued, ended (and how long it was) or was saved by a freeze, the
-        calendar being opened and from where. Versions up to 1.10.0 also send the stage Doblin has
+        whether a streak continued or was saved by a freeze (and how many days it had reached), or
+        ended (and how long it was), the calendar being opened and from where. Versions up to 1.10.0 also send the stage Doblin has
         reached and the stage chosen to wear</li>
       <li><b>Guidance</b> — the first-run tour starting, ending (and at which step) or being
-        replayed; a help (ⓘ) tip being opened</li>
-      <li><b>Screens and settings</b> — which tab was viewed, which settings were switched
-        (notifications, motion, haptics, portrait lock, theme, language, the default
-        reminder, the morning notification), and clearing all
+        replayed; a help (ⓘ) tip being opened (and which one)</li>
+      <li><b>Screens and settings</b> — which tab was viewed, which settings were changed and
+        to what (notifications, motion, haptics, portrait lock and the morning notification on or
+        off; the theme, language and default reminder that were picked), and clearing all
         data (how many tasks, and the lifetime completed count)</li>
       <li><b>App rating</b> — that a review was asked for (from version 1.11.0, with the number of
         beads at that moment), and that the rating link in Settings was tapped</li>
     </ul>
     <p class="ko"><b>Firebase가 스스로 기록하는 것</b>도 있습니다: 앱을 처음 연 것, 앱을 쓴
-    횟수와 머문 시간, 앱과 iOS의 업데이트. 여기에 기기 모델, iOS와 앱 버전, 기기 언어,
+    횟수와 머문 시간, 앱과 iOS의 업데이트, 앱이 충돌한 것과 그 시각. 여기에 기기 모델, iOS와 앱 버전, 기기 언어,
     <b>대략적인 지역</b>(나라와 도시 수준)이 함께 붙습니다. 지역은 위치 권한을 쓰지 않고
     Google이 일부를 가린 IP 주소에서 짐작한 것입니다.</p>
     <p><b>Firebase also records a few things on its own</b>: the first time the app is
-    opened, how often and how long it is used, and updates of the app and of iOS. With
+    opened, how often and how long it is used, updates of the app and of iOS, and that the app
+    crashed and when. With
     them come the device model, the iOS and app versions, the device language, and an
     <b>approximate region</b> (country and city level). The region is estimated by Google
     from a partly masked IP address; no location permission is used.</p>

@@ -65,7 +65,7 @@
   <header>
     <a class="back" href="index.html">← Doblin 지원 / Support</a>
     <h1>개인정보 처리방침<br>Privacy Policy</h1>
-    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-12-23</p>
+    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-12-28</p>
   </header>
 
   <div class="summary">
@@ -113,26 +113,31 @@
       <li><b>An anonymous app-instance ID</b> — a random identifier that disappears
         when you delete the app</li>
     </ul>
-    <p class="ko"><b>Doblin이 보내는 사용 통계의 전체 목록입니다</b> (버전 1.10.0 기준, 33개).
+    <p class="ko"><b>Doblin이 보내는 사용 통계의 전체 목록입니다</b> (버전 1.11.0 기준, 37개).
     이 목록과 그 아래에 적은 Firebase의 자동 기록 말고는 보내지 않습니다. 이전 버전은 이 중
     일부만 보냅니다 — 목록이 늘어난 것이지 성격이 바뀐 것은 아닙니다.</p>
-    <p><b>The complete list of usage statistics Doblin sends</b> (33 as of version 1.10.0).
+    <p><b>The complete list of usage statistics Doblin sends</b> (37 as of version 1.11.0).
     Beyond it there is only what Firebase records on its own, described below the
     list. Earlier versions send a subset of it — the list grew; the kind of thing on
     it did not change.</p>
     <ul class="ko">
       <li><b>할 일</b> — 추가(어느 화면에서, 마감을 함께 정했는지, 날짜를 문장으로 적었는지),
-        완료(지났던 할 일인지, 어느 화면인지), 편집(<b>어떤 항목이 바뀌었는지 여부만</b>),
+        완료(지났던 할 일인지, 어느 화면인지), 하지 않기로 하고 빼기(반복 할 일인지), 편집(<b>어떤 항목이 바뀌었는지 여부만</b>),
         삭제(어디서 지웠는지, 완료된 것이었는지, 마감이 있었는지), 마감 한 번에 옮기기,
         되돌리기, 순서 바꾸기, 지금 할 일 카드 넘기기, 한꺼번에 적기로 여러 개 담기(<b>몇 개를
-        담았는지만</b>)</li>
+        담았는지</b>와 이어 쓴 글을 나눴는지, 나눈 것을 고쳤는지만)</li>
       <li><b>체크리스트</b> — 단계 수와 늘고 준 개수, 펼쳐 봤는지, 단계를 체크했는지와 진행 정도</li>
       <li><b>알림</b> — 어떤 종류의 알림을 걸었는지(마감 시각 / 10분·30분·1시간·1일 전 /
         직접 고른 시각)와 그 할 일에 마감이 있었는지, 기기의 <b>알림 권한 상태</b>,
         아침 알림을 켤지 물었는지와 그 답(켬 / 안 켬 / 권한이 막혀 있음), 아침 알림을 눌러
         앱을 열었는지</li>
-      <li><b>성장·스트릭</b> — 도달한 단계, 골라 입은 단계, 스트릭이 이어짐·끊김(잃은 일수)·
-        프리즈 사용, 달력을 열었는지와 어디서 열었는지</li>
+      <li><b>떠올리기·첫날</b> — 떠올리기 단추 다섯 가지(연락할 사람·일·집안일·살 것·돈) 가운데
+        무엇을 눌렀고 할 일로 이어졌는지, 처음 설치한 날 담은 할 일의 <b>개수</b>, 설치 1·7·30일째에
+        다시 열었는지</li>
+      <li><b>구슬·스트릭</b> — 구슬 화면을 열었는지, 한 달 그림의 공유 창을 열었는지와 그때 할 일
+        글을 켰는지(<b>글과 그림은 보내지 않습니다</b>), 스트릭이 이어짐·끊김(잃은 일수)·프리즈 사용,
+        달력을 열었는지와 어디서 열었는지. 1.10.0까지의 버전은 도블린이 도달한 단계와 골라 입은
+        단계도 보냅니다</li>
       <li><b>안내</b> — 첫 실행 둘러보기의 시작·종료(어느 단계에서 끝냈는지)·다시 보기,
         도움말(ⓘ) 열기</li>
       <li><b>화면·설정</b> — 어떤 탭을 봤는지, 설정에서 무엇을 켜고 껐는지(알림·모션·햅틱·
@@ -141,10 +146,11 @@
     </ul>
     <ul>
       <li><b>Tasks</b> — added (which screen, whether a due date came with it, whether the
-        date was typed as words), completed (whether it was late, which screen), edited
+        date was typed as words), completed (whether it was late, which screen), let go (whether it repeats), edited
         (<b>only which fields changed</b>), deleted (from where, whether it was done,
         whether it had a deadline), one-tap deferral, undo, reordering, swiping the Now
-        card, adding several at once from a brain dump (<b>only how many</b>)</li>
+        card, adding several at once from a brain dump (<b>only how many</b>, whether the page was
+        split into tasks and whether the split was changed)</li>
       <li><b>Checklists</b> — how many steps and how many were added or removed, whether one
         was unfolded, whether a step was ticked and how far through it is</li>
       <li><b>Reminders</b> — which kind was chosen (at the due time / 10 minutes, 30 minutes,
@@ -152,9 +158,15 @@
         the device's <b>notification permission status</b>, whether the morning notification
         was offered and the answer (accepted / declined / blocked), and whether the app was
         opened by tapping it</li>
-      <li><b>Growth and streaks</b> — the stage reached, the stage chosen to wear, whether a
-        streak continued, ended (and how long it was) or was saved by a freeze, the
-        calendar being opened and from where</li>
+      <li><b>Prompts and the first day</b> — which of the five &ldquo;what about&hellip;&rdquo; buttons (people,
+        work, home, shopping, money) was tapped and whether a task came of it, <b>how many</b> tasks
+        were added on the day the app was installed, and whether it was opened again 1, 7 and 30
+        days later</li>
+      <li><b>Beads and streaks</b> — the beads being opened, the share sheet for a month&rsquo;s picture
+        being opened and whether the tasks were shown on it (<b>never the words or the picture</b>),
+        whether a streak continued, ended (and how long it was) or was saved by a freeze, the
+        calendar being opened and from where. Versions up to 1.10.0 also send the stage Doblin has
+        reached and the stage chosen to wear</li>
       <li><b>Guidance</b> — the first-run tour starting, ending (and at which step) or being
         replayed; a help (ⓘ) tip being opened</li>
       <li><b>Screens and settings</b> — which tab was viewed, which settings were switched
@@ -193,11 +205,13 @@
 
   <section>
     <h2>기기에 저장되는 것 · What stays on your device</h2>
-    <p class="ko">할 일, 마감일, 설정, 성장 기록 등 앱에서 만든 모든 내용은
-    Apple의 SwiftData를 통해 <b>기기 안에만</b> 저장됩니다. 이 데이터는 사용자의 것이며,
+    <p class="ko">할 일, 마감일, 설정, 끝낸 기록 등 앱에서 만든 모든 내용은
+    Apple의 SwiftData를 통해 <b>기기 안에만</b> 저장됩니다. 한 달 구슬 그림도 기기에서 만들며,
+    공유 창에서 직접 고른 곳에만 갑니다. 그림에 할 일 글을 넣을지는 직접 켤 때만 정해집니다. 이 데이터는 사용자의 것이며,
     앱을 삭제하면 함께 삭제됩니다.</p>
     <p>Your tasks, due dates, settings, and progress are stored <b>only on your
-    device</b> via Apple's SwiftData. This data is yours and is removed when you
+    device</b> via Apple's SwiftData. The picture of a month's beads is made on the device too, and
+    goes only where you send it from the share sheet; your tasks are on it only if you turn that on. This data is yours and is removed when you
     delete the app.</p>
   </section>
 

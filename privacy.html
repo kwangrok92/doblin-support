@@ -65,7 +65,7 @@
   <header>
     <a class="back" href="index.html">← Doblin 지원 / Support</a>
     <h1>개인정보 처리방침<br>Privacy Policy</h1>
-    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-12-28</p>
+    <p class="meta">Doblin · 최종 업데이트 Last updated: 2026-12-30</p>
   </header>
 
   <div class="summary">
@@ -104,6 +104,9 @@
       <li><b>사용 통계</b> — 어떤 화면을 봤는지, 할 일을 추가·완료했는지 같은
         <b>동작의 종류</b>와 횟수</li>
       <li><b>익명 앱 인스턴스 ID</b> — 앱을 지우면 함께 사라지는 임의의 식별자</li>
+      <li><b>iOS 기기 번호(IDFV)</b> — iOS가 개발자마다 다르게 만들어 주는 임의의 번호. 같은 개발자가 만든
+        앱끼리는 같은 번호이고, 다른 회사의 앱에서는 다른 번호입니다. 이 개발자의 앱을 기기에서 모두
+        지웠다가 다시 설치하면 바뀝니다</li>
     </ul>
     <p>To find out why the app crashed and which features actually get used,
     Doblin uses <b>Google Firebase</b> (Crashlytics and Analytics). What is sent:</p>
@@ -115,20 +118,23 @@
         viewed, a task was added or completed) and how often</li>
       <li><b>An anonymous app-instance ID</b> — a random identifier that disappears
         when you delete the app</li>
+      <li><b>The identifier for vendor (IDFV)</b> — a random number iOS makes for each developer. Apps
+        by the same developer see the same one, and apps by other companies see a different one. It
+        changes if you delete all of this developer&rsquo;s apps from the device and install one again</li>
     </ul>
-    <p class="ko"><b>Doblin이 보내는 사용 통계의 전체 목록입니다</b> (버전 1.11.0 기준, 37개).
+    <p class="ko"><b>Doblin이 보내는 사용 통계의 전체 목록입니다</b> (버전 1.11.0 기준, 34개).
     이 목록과 그 아래에 적은 Firebase의 자동 기록 말고는 보내지 않습니다. 이전 버전은 이 중
-    일부만 보냅니다 — 목록이 늘어난 것이지 성격이 바뀐 것은 아닙니다.</p>
-    <p><b>The complete list of usage statistics Doblin sends</b> (37 as of version 1.11.0).
+    일부와, 아래에 "1.10.0까지"라고 적은 것을 보냅니다. 성격이 바뀐 것은 아닙니다.</p>
+    <p><b>The complete list of usage statistics Doblin sends</b> (34 as of version 1.11.0).
     Beyond it there is only what Firebase records on its own, described below the
-    list. Earlier versions send a subset of it — the list grew; the kind of thing on
-    it did not change.</p>
+    list. Earlier versions send a subset of it, and what is marked below as
+    &ldquo;up to 1.10.0&rdquo;; the kind of thing on it did not change.</p>
     <ul class="ko">
       <li><b>할 일</b> — 추가(어느 화면에서, 마감을 함께 정했는지, 날짜를 문장으로 적었는지),
         완료(지났던 할 일인지, 어느 화면인지), 하지 않기로 하고 빼기(반복 할 일인지), 편집(<b>어떤 항목이 바뀌었는지 여부만</b>),
         삭제(어디서 지웠는지, 완료된 것이었는지, 마감이 있었는지), 마감 한 번에 옮기기(오늘·내일·주말
         중 어디로 옮겼는지, 얼마나 지나 있었는지를 몇 시간·며칠·몇 주 같은 구간으로), 되돌리기(삭제·완료처럼
-        어떤 동작을 되돌렸는지), 순서 바꾸기, 지금 할 일 카드 넘기기(앞으로인지 뒤로인지), 한꺼번에 적기로 여러 개 담기(<b>몇 개를
+        어떤 동작을 되돌렸는지), 순서 바꾸기, 지금 할 일 넘기기(앞으로인지 뒤로인지), 한꺼번에 적기로 여러 개 담기(<b>몇 개를
         담았는지</b>와 이어 쓴 글을 나눴는지, 나눈 것을 고쳤는지만)</li>
       <li><b>체크리스트</b> — 단계 수와 늘고 준 개수, 펼쳐 봤는지, 단계를 체크했는지와 진행 정도</li>
       <li><b>알림</b> — 어떤 종류의 알림을 걸었는지(마감 시각 / 10분·30분·1시간·1일 전 /
@@ -138,15 +144,14 @@
       <li><b>떠올리기·첫날</b> — 떠올리기 단추 다섯 가지(연락할 사람·일·집안일·살 것·돈) 가운데
         무엇을 눌렀고 할 일로 이어졌는지, 처음 설치한 날 담은 할 일의 <b>개수</b>, 설치 1·7·30일째에
         다시 열었는지</li>
-      <li><b>구슬·스트릭</b> — 구슬 화면을 열었는지, 한 달 그림의 공유 창을 열었는지와 그때 할 일
-        글을 켰는지(<b>글과 그림은 보내지 않습니다</b>), 스트릭이 이어짐(며칠째인지)·끊김(잃은 일수)·프리즈 사용(며칠째인지),
-        달력을 열었는지와 어디서 열었는지. 1.10.0까지의 버전은 도블린이 도달한 단계와 골라 입은
-        단계도 보냅니다</li>
-      <li><b>안내</b> — 첫 실행 둘러보기의 시작·종료(어느 단계에서 끝냈는지)·다시 보기,
-        도움말(ⓘ) 열기(어느 도움말인지)</li>
+      <li><b>조각이불·스트릭</b> — 조각이불(달력)을 열었는지와 어디서 열었는지, 한 달 그림의 공유 창을 열었는지와 그때 할 일
+        글을 켰는지(<b>글과 그림은 보내지 않습니다</b>), 스트릭이 이어짐(며칠째인지)·끊김(잃은 일수)·프리즈 사용(며칠째인지).
+        1.10.0까지의 버전은 도블린이 도달한 단계와 골라 입은 단계도 보냅니다</li>
+      <li><b>안내</b> — 설정에서 안내를 다시 봤는지. 1.10.0까지의 버전은 첫 실행 둘러보기의 시작·종료(어느 단계에서
+        끝냈는지)와 도움말(ⓘ) 열기(어느 도움말인지)도 보냅니다</li>
       <li><b>화면·설정</b> — 어떤 탭을 봤는지, 설정에서 무엇을 무엇으로 바꿨는지(알림·모션·햅틱·
         세로 고정·아침 알림은 켬과 끔, 테마·언어·기본 알림은 고른 값), 데이터 전체 삭제(지운 할 일 수와 누적 완료 수)</li>
-      <li><b>앱 평가</b> — 평가 요청이 나갔는지(버전 1.11.0부터는 그때의 구슬 수도), 설정의 평가 링크를 눌렀는지</li>
+      <li><b>앱 평가</b> — 평가 요청이 나갔는지(버전 1.11.0부터는 그때까지 끝낸 일의 수도), 설정의 평가 링크를 눌렀는지</li>
     </ul>
     <ul>
       <li><b>Tasks</b> — added (which screen, whether a due date came with it, whether the
@@ -154,7 +159,7 @@
         (<b>only which fields changed</b>), deleted (from where, whether it was done,
         whether it had a deadline), one-tap deferral (to today, tomorrow or the weekend, and
         roughly how late it was, as a range such as hours, days or weeks), undo (which kind of action
-        was undone), reordering, swiping the Now card (forward or back), adding several at once from a brain dump (<b>only how many</b>, whether the page was
+        was undone), reordering, moving to another task on Now (forward or back), adding several at once from a brain dump (<b>only how many</b>, whether the page was
         split into tasks and whether the split was changed)</li>
       <li><b>Checklists</b> — how many steps and how many were added or removed, whether one
         was unfolded, whether a step was ticked and how far through it is</li>
@@ -167,28 +172,29 @@
         work, home, shopping, money) was tapped and whether a task came of it, <b>how many</b> tasks
         were added on the day the app was installed, and whether it was opened again 1, 7 and 30
         days later</li>
-      <li><b>Beads and streaks</b> — the beads being opened, the share sheet for a month&rsquo;s picture
-        being opened and whether the tasks were shown on it (<b>never the words or the picture</b>),
+      <li><b>The quilt and streaks</b> — the quilt (the calendar) being opened and from where, the share sheet for a
+        month&rsquo;s picture being opened and whether the tasks were shown on it (<b>never the words or the picture</b>),
         whether a streak continued or was saved by a freeze (and how many days it had reached), or
-        ended (and how long it was), the calendar being opened and from where. Versions up to 1.10.0 also send the stage Doblin has
+        ended (and how long it was). Versions up to 1.10.0 also send the stage Doblin has
         reached and the stage chosen to wear</li>
-      <li><b>Guidance</b> — the first-run tour starting, ending (and at which step) or being
-        replayed; a help (ⓘ) tip being opened (and which one)</li>
+      <li><b>Guidance</b> — the guide being opened again from Settings. Versions up to 1.10.0 also send
+        the first-run tour starting and ending (and at which step), and a help (ⓘ) tip being opened
+        (and which one)</li>
       <li><b>Screens and settings</b> — which tab was viewed, which settings were changed and
         to what (notifications, motion, haptics, portrait lock and the morning notification on or
         off; the theme, language and default reminder that were picked), and clearing all
         data (how many tasks, and the lifetime completed count)</li>
       <li><b>App rating</b> — that a review was asked for (from version 1.11.0, with the number of
-        beads at that moment), and that the rating link in Settings was tapped</li>
+        tasks finished by then), and that the rating link in Settings was tapped</li>
     </ul>
     <p class="ko"><b>Firebase가 스스로 기록하는 것</b>도 있습니다: 앱을 처음 연 것, 앱을 쓴
-    횟수와 머문 시간, 앱과 iOS의 업데이트, 앱이 충돌한 것과 그 시각. 여기에 기기 모델, iOS와 앱 버전, 기기 언어,
+    횟수와 머문 시간, 앱과 iOS의 업데이트, 앱이 충돌한 것과 그 시각. 여기에 위의 두 식별자, 기기 모델, iOS와 앱 버전, <b>기기 언어</b>,
     <b>대략적인 지역</b>(나라와 도시 수준)이 함께 붙습니다. 지역은 위치 권한을 쓰지 않고
     Google이 일부를 가린 IP 주소에서 짐작한 것입니다.</p>
     <p><b>Firebase also records a few things on its own</b>: the first time the app is
     opened, how often and how long it is used, updates of the app and of iOS, and that the app
     crashed and when. With
-    them come the device model, the iOS and app versions, the device language, and an
+    them come the two identifiers above, the device model, the iOS and app versions, the <b>device language</b>, and an
     <b>approximate region</b> (country and city level). The region is estimated by Google
     from a partly masked IP address; no location permission is used.</p>
     <p class="ko">위 목록은 전부 <b>동작의 종류와 횟수</b>이고, 값은 숫자이거나 미리 정해진 몇 개의
@@ -212,11 +218,11 @@
   <section>
     <h2>기기에 저장되는 것 · What stays on your device</h2>
     <p class="ko">할 일, 마감일, 설정, 끝낸 기록 등 앱에서 만든 모든 내용은
-    Apple의 SwiftData를 통해 <b>기기 안에만</b> 저장됩니다. 한 달 구슬 그림도 기기에서 만들며,
+    Apple의 SwiftData를 통해 <b>기기 안에만</b> 저장됩니다. 한 달을 담은 그림도 기기에서 만들며,
     공유 창에서 직접 고른 곳에만 갑니다. 그림에 할 일 글을 넣을지는 직접 켤 때만 정해집니다. 이 데이터는 사용자의 것이며,
     앱을 삭제하면 함께 삭제됩니다.</p>
     <p>Your tasks, due dates, settings, and progress are stored <b>only on your
-    device</b> via Apple's SwiftData. The picture of a month's beads is made on the device too, and
+    device</b> via Apple's SwiftData. The picture of a month is made on the device too, and
     goes only where you send it from the share sheet; your tasks are on it only if you turn that on. This data is yours and is removed when you
     delete the app.</p>
   </section>
